@@ -12095,6 +12095,7 @@ metadata	diva-outputGroup	collectTerm	dataQualityIndexTerm
 metadata	diva-outputGroup	collectTerm	doiIndexTerm
 metadata	diva-outputGroup	collectTerm	genericIdIndexTerm
 metadata	diva-outputGroup	collectTerm	genericIndexTerm
+metadata	diva-outputGroup	collectTerm	identifierDoiStorageTerm
 metadata	diva-outputGroup	collectTerm	localIdCollectIndexTerm
 metadata	diva-outputGroup	collectTerm	localLabelLinkedRecordIdIndexTerm
 metadata	diva-outputGroup	collectTerm	noteExternalCollectIndexTerm
@@ -24174,6 +24175,7 @@ metadata	relatedCourseGroup	validationType	metadataGroup
 metadata	relatedItemBookGroup	collectTerm	doiIndexTerm
 metadata	relatedItemBookGroup	collectTerm	genericIdIndexTerm
 metadata	relatedItemBookGroup	collectTerm	genericIndexTerm
+metadata	relatedItemBookGroup	collectTerm	identifierDoiStorageTerm
 metadata	relatedItemBookGroup	collectTerm	outputLinkedRecordIdIndexTerm
 metadata	relatedItemBookGroup	metadata	bookLink
 metadata	relatedItemBookGroup	metadata	editionTextVar
@@ -24334,6 +24336,7 @@ metadata	relatedItemPartJournalGroup	validationType	metadataGroup
 metadata	relatedItemProceedingGroup	collectTerm	doiIndexTerm
 metadata	relatedItemProceedingGroup	collectTerm	genericIdIndexTerm
 metadata	relatedItemProceedingGroup	collectTerm	genericIndexTerm
+metadata	relatedItemProceedingGroup	collectTerm	identifierDoiStorageTerm
 metadata	relatedItemProceedingGroup	collectTerm	outputLinkedRecordIdIndexTerm
 metadata	relatedItemProceedingGroup	metadata	identifierDoiTextVar
 metadata	relatedItemProceedingGroup	metadata	identifierIsbnTextVar
@@ -43935,7 +43938,9 @@ recordType	diva-organisation	text	diva-organisationPluralText
 recordType	diva-organisation	text	diva-organisationText
 recordType	diva-organisation	user	161616
 recordType	diva-organisation	validationType	recordType
+recordType	diva-output	collectTerm	identifierDoiStorageTerm
 recordType	diva-output	collectTerm	oldIdStorageTerm
+recordType	diva-output	collectTerm	permissionUnitStorageTerm
 recordType	diva-output	collectTerm	urnStorageTerm
 recordType	diva-output	metadata	diva-outputGroup
 recordType	diva-output	presentation	diva-outputAutocompletePGroup
