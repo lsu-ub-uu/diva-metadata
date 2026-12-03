@@ -24175,7 +24175,6 @@ metadata	relatedCourseGroup	validationType	metadataGroup
 metadata	relatedItemBookGroup	collectTerm	doiIndexTerm
 metadata	relatedItemBookGroup	collectTerm	genericIdIndexTerm
 metadata	relatedItemBookGroup	collectTerm	genericIndexTerm
-metadata	relatedItemBookGroup	collectTerm	identifierDoiStorageTerm
 metadata	relatedItemBookGroup	collectTerm	outputLinkedRecordIdIndexTerm
 metadata	relatedItemBookGroup	metadata	bookLink
 metadata	relatedItemBookGroup	metadata	editionTextVar
@@ -24336,7 +24335,6 @@ metadata	relatedItemPartJournalGroup	validationType	metadataGroup
 metadata	relatedItemProceedingGroup	collectTerm	doiIndexTerm
 metadata	relatedItemProceedingGroup	collectTerm	genericIdIndexTerm
 metadata	relatedItemProceedingGroup	collectTerm	genericIndexTerm
-metadata	relatedItemProceedingGroup	collectTerm	identifierDoiStorageTerm
 metadata	relatedItemProceedingGroup	collectTerm	outputLinkedRecordIdIndexTerm
 metadata	relatedItemProceedingGroup	metadata	identifierDoiTextVar
 metadata	relatedItemProceedingGroup	metadata	identifierIsbnTextVar
@@ -43172,6 +43170,11 @@ presentation	urnOutputPVar	recordType	presentation
 presentation	urnOutputPVar	system	diva
 presentation	urnOutputPVar	user	161616
 presentation	urnOutputPVar	validationType	presentationVar
+presentation	urnPVar	metadata	urnTextVar
+presentation	urnPVar	recordType	presentation
+presentation	urnPVar	system	diva
+presentation	urnPVar	user	161616
+presentation	urnPVar	validationType	presentationVar
 presentation	urnSearchOutputPVar	metadata	urnSearchTextVar
 presentation	urnSearchOutputPVar	recordType	presentation
 presentation	urnSearchOutputPVar	system	diva
