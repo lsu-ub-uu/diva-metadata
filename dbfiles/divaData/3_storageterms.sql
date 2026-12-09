@@ -1,7 +1,19 @@
 COPY public.storageterm (recordtype, recordid, storagetermid, value, storagekey) FROM stdin;
 diva-output	27	permissionUnitStorageTerm	permissionUnit_uu	permissionUnit
-diva-output	27	urnStorageTerm	urn:nbn:se:diva-27	urn
 diva-output	27	identifierDoiStorageTerm	10.1371/journal.pone.0360628	identifierDoi
-diva-output	28	permissionUnitStorageTerm	permissionUnit_uu	permissionUnit
-diva-output	28	urnStorageTerm	urn:nbn:se:diva-28	urn
+diva-output	27	urnStorageTerm	urn:nbn:se:diva-27	urn
 diva-output	28	identifierDoiStorageTerm	10.1177/20552076261487644	identifierDoi
+diva-output	28	urnStorageTerm	urn:nbn:se:diva-28	urn
+diva-output	28	permissionUnitStorageTerm	permissionUnit_uu	permissionUnit
+diva-output	29	urnStorageTerm	urn:nbn:se:diva-29	urn
+diva-output	29	permissionUnitStorageTerm	permissionUnit_bth	permissionUnit
+diva-output	29	identifierDoiStorageTerm	10.1234/5672	identifierDoi
+diva-output	29	identifierOpenAlexStorageTerm	w1605062572	identifierOpenAlex
+diva-output	31	identifierOpenAlexStorageTerm	w1605062576	identifierOpenAlex
+diva-output	31	permissionUnitStorageTerm	permissionUnit_bth	permissionUnit
+diva-output	31	identifierDoiStorageTerm	10.1234/5678	identifierDoi
+diva-output	31	identifierIsrnStorageTerm	123456789	identifierIsrn
+diva-output	31	urnStorageTerm	urn:nbn:se:diva-31	urn
+diva-person	26	nameIdentifierOrcidStorageTerm	0000-0003-1377-5676	nameIdentifierOrcid
+diva-person	28	nameIdentifierOrcidStorageTerm	0000-0003-1377-5677	nameIdentifierOrcid
+diva-person	28	nameIdentifierOrcidStorageTerm	0000-0003-1377-5676	nameIdentifierOrcid
